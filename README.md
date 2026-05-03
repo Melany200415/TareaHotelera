@@ -43,6 +43,4 @@ Cada tipo de habitación redefine el método `calcularHospedaje()` según sus ca
 - Validaciones  
 - Uso de `Scanner`
 
----
 
-##  Estructura del Proyecto
